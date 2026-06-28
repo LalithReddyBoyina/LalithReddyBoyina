@@ -92,5 +92,5 @@ I am passionate about building intelligent robotic systems using ROS2, NVIDIA Is
 
 ## 📫 Connect with Me
 
-- LinkedIn: *(Add your LinkedIn URL)*
+- LinkedIn: *https://www.linkedin.com/in/lalith-reddyboyina-555b50340/*
 - Email: **reddyboyinalalith@gmail.com**
